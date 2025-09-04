@@ -1,0 +1,32 @@
+body{
+    font-family: 'poppins', sans-serif;
+    background-color: antiquewhite;
+}
+  
+h1{
+    text-align: center;
+    margin: 40px;
+    font-size: 50px;
+}
+
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: auto;
+    background-color: white;
+}
+td, th{
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+th{
+    background-color: black;
+    color: aliceblue;
+}
+
+.vertical{
+    background-color: black;
+    color: aliceblue;
+}
